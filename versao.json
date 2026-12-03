@@ -1,1 +1,6 @@
-{"v": 122, "apk": 51, "link": "https://github.com/miniemtecnologia/painel-vmix/actions/runs/47129765109/artifacts/15733223994", "novidade": "Duplicar botão mantém o tamanho (largura x altura)"}
+{
+ "v": 123,
+ "apk": 52,
+ "link": "https://github.com/miniemtecnologia/painel-vmix/actions/runs/47134634678/artifacts/15739847977",
+ "novidade": "Fixar botão no modelo da importação (posição e tamanho); câmeras entram no lugar do modelo."
+}
