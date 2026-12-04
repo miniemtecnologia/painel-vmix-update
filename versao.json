@@ -1,6 +1,6 @@
 {
- "v": 124,
- "apk": 53,
- "link": "https://github.com/miniemtecnologia/painel-vmix/actions/runs/47160123007/artifacts/15753391208",
- "novidade": "GC: apagar nomes não desloca mais a linha do vMix; exportar CSV pelo compartilhamento."
+ "v": 125,
+ "apk": 54,
+ "link": "https://github.com/miniemtecnologia/painel-vmix/actions/runs/47382614335/artifacts/15864872971",
+ "novidade": "Modo editor reconhece câmeras com qualquer nome."
 }
