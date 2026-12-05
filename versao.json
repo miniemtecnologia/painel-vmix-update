@@ -1,7 +1,8 @@
 {
- "v": 126,
- "apk": 55,
- "link": "https://github.com/miniemtecnologia/painel-vmix/actions/runs/47551209714/artifacts/15945982466",
- "novidade": "Atualização automática do painel pela internet (Cloudflare).",
- "nativo": 126
+ "v": 127,
+ "apk": 56,
+ "link": "https://github.com/miniemtecnologia/painel-vmix/actions/runs/47580542163/artifacts/15958576544",
+ "novidade": "Config no topo com Minimizar/Fechar, memória de 30 IPs, config mais limpa.",
+ "nativo": 127,
+ "ota": "https://painel-vmix-28g6x6k6.pages.dev/"
 }
