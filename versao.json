@@ -1,6 +1,7 @@
 {
- "v": 125,
- "apk": 54,
- "link": "https://github.com/miniemtecnologia/painel-vmix/actions/runs/47382614335/artifacts/15864872971",
- "novidade": "Modo editor reconhece câmeras com qualquer nome."
+ "v": 126,
+ "apk": 55,
+ "link": "https://github.com/miniemtecnologia/painel-vmix/actions/runs/47551209714/artifacts/15945982466",
+ "novidade": "Atualização automática do painel pela internet (Cloudflare).",
+ "nativo": 126
 }
