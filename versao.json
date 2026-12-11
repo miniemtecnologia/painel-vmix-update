@@ -1,8 +1,8 @@
 {
- "v": 127,
- "apk": 56,
- "link": "https://github.com/miniemtecnologia/painel-vmix/actions/runs/47580542163/artifacts/15958576544",
- "novidade": "Config no topo com Minimizar/Fechar, memória de 30 IPs, config mais limpa.",
- "nativo": 127,
+ "v": 128,
+ "apk": 57,
+ "link": "https://github.com/miniemtecnologia/painel-vmix/actions/runs/48798319778/artifacts/16527744347",
+ "novidade": "Modo Cabo USB: liga o painel ao vMix pelo cabo USB, sem Wi-Fi. Memória de 50 IPs.",
+ "nativo": 128,
  "ota": "https://painel-vmix-28g6x6k6.pages.dev/"
 }
